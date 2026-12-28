@@ -9,9 +9,9 @@ export function HomeServices() {
       <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <SectionHeading
           id="services-heading"
-          eyebrow={`Our ${OPEN_SERVICES.length} services, and more coming`}
+          eyebrow={`Our ${OPEN_SERVICES.length} services`}
           title="Everyday care, under one roof"
-          intro="From a midnight fever to your baby's first vaccines: consultation, laboratory, pharmacy and admission in one place at Maili Sita, without the trip to town. A surgical theatre and dental care are coming soon."
+          intro="From a midnight fever to your baby's first vaccines: consultation, laboratory, pharmacy, admission, a surgical theatre and dental care in one place at Maili Sita, without the trip to town."
         />
         <ButtonLink href="/services" variant="secondary" className="self-start md:self-auto">
           All services <ArrowRight className="size-4" aria-hidden />

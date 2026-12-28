@@ -48,9 +48,9 @@ const GROUPS: { id: string; title: string; intro: string; codes: ServiceCode[] }
     codes: ["chronic-care", "specialist-clinics", "physiotherapy", "inpatient"],
   },
   {
-    id: "coming-soon",
-    title: "Coming soon",
-    intro: "New services opening at Primegala. Open one to be told the day it starts.",
+    id: "surgery-and-dental",
+    title: "Surgery and dental care",
+    intro: "Planned and urgent operations in our surgical theatre, and dental care for adults and children.",
     codes: ["theatre", "dental-care"],
   },
 ];
@@ -75,7 +75,7 @@ export default function ServicesPage() {
         crumbs={[{ name: "Services", path: "/services" }]}
         eyebrow="Our services"
         title="Care for every stage of life, six miles closer"
-        intro={`Primegala offers ${OPEN_SERVICES.length} services under one roof at Maili Sita, open 24 hours: outpatient and urgent care, a GP clinic, maternity and antenatal care, obstetrics and gynaecology, family planning, child health, HIV testing, laboratory, pharmacy, inpatient admission, chronic disease care, physiotherapy, specialist clinics and minor surgery. A surgical theatre and dental care are coming soon.${site.shaContracted ? " SHA is accepted for eligible services." : ""}`}
+        intro={`Primegala offers ${OPEN_SERVICES.length} services under one roof at Maili Sita, open 24 hours: outpatient and urgent care, a GP clinic, maternity and antenatal care, obstetrics and gynaecology, family planning, child health, HIV testing, laboratory, pharmacy, inpatient admission, chronic disease care, physiotherapy, specialist clinics, minor surgery, a surgical theatre and dental care.${site.shaContracted ? " SHA is accepted for eligible services." : ""}`}
       >
         <ButtonLink href="/book" size="lg" track="book_click_services">
           <CalendarCheck className="size-5" aria-hidden /> Book a visit

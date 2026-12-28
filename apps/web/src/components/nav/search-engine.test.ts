@@ -37,10 +37,18 @@ describe("search index", () => {
 
   it("says 'coming soon' only about services announced as coming soon", () => {
     const soon = SERVICE_PAGES.filter((s) => s.comingSoon).map((s) => `/services/${s.slug}`);
-    expect(soon.length).toBeGreaterThan(0);
-    const allowed = new Set([...soon, "/services"]);
+    const allowed = new Set(soon.length > 0 ? [...soon, "/services"] : []);
     const hits = entries.filter((e) => JSON.stringify(e).toLowerCase().includes("coming soon"));
     for (const e of hits) expect(allowed.has(e.href)).toBe(true);
+  });
+
+  it("shows the surgical theatre and dental care as open", () => {
+    for (const slug of ["surgical-theatre", "dental-care"]) {
+      const service = SERVICE_PAGES.find((s) => s.slug === slug);
+      expect(service).toBeDefined();
+      expect(service?.comingSoon).toBeFalsy();
+      expect(JSON.stringify(service)).not.toMatch(/coming soon|not open yet|not yet|register your interest/i);
+    }
   });
 });
 

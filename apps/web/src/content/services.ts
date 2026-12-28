@@ -947,16 +947,16 @@ export const SERVICE_PAGES: ServiceContent[] = [
     slug: "surgical-theatre",
     name: "Surgical Theatre",
     icon: "Scissors",
-    comingSoon: true,
-    summary: "Coming soon: an operating theatre for planned and urgent surgery, closer to home.",
-    metaTitle: "Surgical Theatre at Maili Sita, Nakuru | Coming Soon",
+    hoursNote: "By booking, after a consultation with our clinicians",
+    summary: "An operating theatre for planned and urgent surgery, closer to home.",
+    metaTitle: "Surgical Theatre at Maili Sita, Nakuru",
     metaDescription:
-      "PRIMEGALA HOSPITAL is opening a surgical theatre at Maili Sita on the Nakuru–Nyahururu Road, for planned and urgent operations closer to home. Register your interest.",
+      "The surgical theatre at PRIMEGALA HOSPITAL, Maili Sita on the Nakuru–Nyahururu Road, is open for planned and urgent operations closer to home. Book a consultation.",
     intro:
-      "Primegala is preparing an operating theatre at Maili Sita, so families along the Nakuru–Nyahururu Road can have planned and urgent operations closer to home. It is not open yet. Leave your details and we will tell you as soon as it is.",
+      "Primegala has an operating theatre at Maili Sita, so families along the Nakuru–Nyahururu Road can have planned and urgent operations closer to home. It starts with a consultation, where a clinician explains your options.",
     story: {
       heading: "Surgery without the long trip",
-      body: "Today, an operation often means travelling to town, waiting, and arranging for family to visit far from home. A theatre at Maili Sita means the same team that knows you before an operation cares for you after it, a short ride from home.",
+      body: "An operation often means travelling to town, waiting, and arranging for family to visit far from home. A theatre at Maili Sita means the same team that knows you before an operation cares for you after it, a short ride from home.",
     },
     offers: [
       "Planned (elective) surgical procedures",
@@ -977,19 +977,19 @@ export const SERVICE_PAGES: ServiceContent[] = [
       "Tell us about allergies, bleeding problems, pregnancy or past reactions to anaesthesia.",
       "Arrange for an adult to accompany you home after the procedure.",
     ],
-    sha: "Once the theatre opens, eligible surgical procedures will be covered according to SHA benefit rules. We will confirm what is covered, and any cost, before your operation.",
+    sha: "Eligible surgical procedures are covered according to SHA benefit rules. We confirm what is covered, and any cost, before your operation.",
     faqs: [
       {
         q: "Is the Primegala theatre open now?",
-        a: "Not yet. It is coming soon. Leave your details and we will let you know when it opens. Until then, our clinicians refer patients who need surgery.",
+        a: "Yes. The surgical theatre at Maili Sita is open. Book a consultation first: a clinician assesses you and plans the operation with you.",
       },
       {
-        q: "What kind of operations will be done?",
+        q: "What kind of operations are done?",
         a: "Planned and urgent procedures suitable for the facility's level. When you need more specialised care, we refer you and help arrange it.",
       },
       {
-        q: "Will SHA cover surgery at Primegala?",
-        a: "Eligible procedures will be covered according to SHA benefit rules. We confirm cover and any costs with you before treatment.",
+        q: "Does SHA cover surgery at Primegala?",
+        a: "Eligible procedures are covered according to SHA benefit rules. We confirm cover and any costs with you before treatment.",
       },
     ],
     keywordGroups: ["theatre", "inpatient"],
@@ -1000,13 +1000,13 @@ export const SERVICE_PAGES: ServiceContent[] = [
     slug: "dental-care",
     name: "Dental Care",
     icon: "Toothbrush",
-    comingSoon: true,
-    summary: "Coming soon: check-ups, fillings, extractions and dental advice for the whole family.",
-    metaTitle: "Dental Care at Maili Sita, Nakuru | Coming Soon",
+    hoursNote: "Call or book to confirm a time for your dental visit",
+    summary: "Check-ups, fillings, extractions and dental advice for the whole family.",
+    metaTitle: "Dental Care at Maili Sita, Nakuru",
     metaDescription:
-      "Dental care is coming to PRIMEGALA HOSPITAL at Maili Sita, Nakuru: check-ups, cleaning, fillings, extractions and children's dental care. Register your interest.",
+      "Dental care at PRIMEGALA HOSPITAL, Maili Sita, Nakuru: check-ups, cleaning, fillings, extractions and children's dental care. Book your visit.",
     intro:
-      "Dental care is coming to Primegala at Maili Sita: check-ups, cleaning, fillings and extractions for adults and children, without the trip to town. It is not open yet. Leave your details and we will tell you when it is.",
+      "Dental care is available at Primegala, Maili Sita: check-ups, cleaning, fillings and extractions for adults and children, without the trip to town.",
     story: {
       heading: "A toothache shouldn't wait for a trip to town",
       body: "Many people put up with a painful tooth for weeks because the nearest dentist is far away. Small problems caught early are simpler to treat. A dental clinic at Maili Sita brings check-ups and treatment closer to home.",
@@ -1030,19 +1030,19 @@ export const SERVICE_PAGES: ServiceContent[] = [
       "Tell us about allergies, heart conditions or pregnancy.",
       "For a child's first visit, tell them what to expect in simple, positive words.",
     ],
-    sha: "Once dental services open, we will confirm what SHA covers, and any cost, before treatment.",
+    sha: "We confirm what SHA covers for dental care, and any cost, before treatment.",
     faqs: [
       {
         q: "Is the dental clinic open now?",
-        a: "Not yet. It is coming soon. Leave your details and we will let you know when it opens.",
+        a: "Yes. Dental care is available at Maili Sita. Call or book online and our team will confirm a time with you.",
       },
       {
-        q: "What should I do about a toothache until then?",
+        q: "What should I do about a toothache before my visit?",
         a: "Rinse with warm salty water and keep the area clean. Come in to the outpatient clinic if you have swelling of the face, fever or pain that stops you sleeping.",
       },
       {
         q: "Will children be seen?",
-        a: "Yes. Children's dental care will be part of the service.",
+        a: "Yes. Children's dental care is part of the service.",
       },
     ],
     keywordGroups: ["dental"],

@@ -102,12 +102,12 @@ const HUDUMA: Record<ServiceCode, { jina: string; maelezo: string }> = {
     maelezo: "Muone daktari bingwa hapa Maili Sita bila kusafiri hadi mjini. Uliza mapokezi siku za kliniki.",
   },
   theatre: {
-    jina: "Chumba cha upasuaji (inakuja hivi karibuni)",
-    maelezo: "Upasuaji uliopangwa na wa dharura karibu na nyumbani. Bado haijafunguliwa: acha maelezo yako tukujulishe.",
+    jina: "Chumba cha upasuaji",
+    maelezo: "Upasuaji uliopangwa na wa dharura karibu na nyumbani. Anza kwa kumuona daktari wetu.",
   },
   "dental-care": {
-    jina: "Huduma za meno (inakuja hivi karibuni)",
-    maelezo: "Uchunguzi wa meno, kusafisha, kuziba na kung'oa meno kwa watu wazima na watoto. Bado haijafunguliwa.",
+    jina: "Huduma za meno",
+    maelezo: "Uchunguzi wa meno, kusafisha, kuziba na kung'oa meno kwa watu wazima na watoto.",
   },
 };
 
@@ -174,8 +174,8 @@ export default function KiswahiliPage() {
         <SectionHeading
           id="huduma"
           eyebrow="Huduma zetu"
-          title="Huduma 16 chini ya paa moja"
-          intro="Bofya huduma yoyote kusoma maelezo zaidi (kurasa hizo ziko kwa Kiingereza). Chumba cha upasuaji na huduma za meno zinakuja hivi karibuni."
+          title="Huduma 18 chini ya paa moja"
+          intro="Bofya huduma yoyote kusoma maelezo zaidi (kurasa hizo ziko kwa Kiingereza). Chumba cha upasuaji na huduma za meno sasa zinapatikana."
         />
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICE_PAGES.map((s) => (

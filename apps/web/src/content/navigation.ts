@@ -23,7 +23,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Services",
     href: "/services",
     panel: "services",
-    intro: "Sixteen services under one roof at Maili Sita, open 24 hours. Theatre and dental care coming soon.",
+    intro: "Eighteen services under one roof at Maili Sita, open 24 hours, now with a surgical theatre and dental care.",
   },
   {
     label: "Patients & Visitors",
